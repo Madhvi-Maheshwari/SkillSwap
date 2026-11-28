@@ -53,5 +53,3 @@ Full steps, ports, demo users, and a manual (multi-terminal) alternative: [docs/
 | Availability match | 10% |
 | Rating | 5% |
 
-
-MIT
